@@ -1,0 +1,27 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Browser Use local runtime
+.browser-harness/
+.browser-use-config/
+downloads/
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
